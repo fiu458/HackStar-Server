@@ -1,7 +1,14 @@
 {
-  "id": "rob-run-ch",
-  "name": "GoodApp",
-  "version": "1.3.0",
-  "description": "GoodApp desktop package",
-  "releaseUrl": "https://github.com/fiu458/HackStar-Server/releases/download/RobRun/GoodApp.Setup.1.3.0.zip"
+  "games": [
+    {
+      "id": "rob-run-ch",
+      "name": "GoodApp",
+      "version": "1.3.0",
+      "description": "GoodApp desktop package",
+      "releaseUrl": "https://github.com/fiu458/HackStar-Server/releases/download/RobRun/GoodApp.Setup.1.3.0.zip",
+      "executable": "GoodApp Setup 1.3.0.exe",
+      "coverUrl": "https://raw.githubusercontent.com/fiu458/HackStar-Server/main/images/goodapp.webp",
+      "stripePriceId": "price_TEST_ID"
+    }
+  ]
 }
