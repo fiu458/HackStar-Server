@@ -4,9 +4,12 @@
       "id": "rob-run-ch",
       "name": "RobRun Ch",
       "version": "1.0.0",
-      "description": "Rob Run kernal cheat",
+      "description": "Rob Run kernel cheat",
       "releaseUrl": "https://github.com/fiu458/HackStar-Server/releases/download/RobRun/ROB.RUN.CH.zip",
-      "executable": "", 
+      "executable": "Rob Run CH.exe",
+      "driver": "RobRunDrv.sys",
+      "mapper": "kdmapper_Release.exe",
+      "elevated": true,
     }
   ]
 }
